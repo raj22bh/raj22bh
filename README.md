@@ -26,13 +26,6 @@ I'm an AI Engineer and Product-minded builder, sitting at the intersection of **
 
 ---
 
-## 🛠️ Featured Projects
-
-| Project | Stack | Highlights |
-|---|---|---|
-| **Automated Resume Relevance Scoring** | n8n, Gemini Chat Model | NLP-based resume feedback tool; tested with 40+ students, cut resume screening time by **60%** |
-| **Draft Automation System** | Integrately, Automation Tools | Automated agreement drafting + review workflow, improving operational efficiency by **22%** |
-| **Data Analyst Agent** | Python, Llama | Autonomous agent for automated data visualization and insight extraction |
 
 ---
 
