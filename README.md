@@ -27,8 +27,6 @@ I'm an AI Engineer and Product-minded builder, sitting at the intersection of **
 ---
 
 
----
-
 ## 🛠️ My Skill Set
 
 <p>
@@ -41,8 +39,8 @@ I'm an AI Engineer and Product-minded builder, sitting at the intersection of **
 - **AI/ML & GenAI:** Generative AI, LangChain, Hugging Face, TensorFlow, PyTorch, Scikit-learn
 - **Automation & Agentic Workflows:** n8n, Integrately, AI agent design
 - **Product & Strategy:** Product Management, Stakeholder Management, Agile Methodologies, Critical Thinking
-- **Data & Analytics:** Data Analytics, Matplotlib, Seaborn, R, Google Colab
-- **Developer Tools:** VS Code, Git/GitHub, Docker, Jupyter Notebook, Notion, Figma, Canva, Trello, ClickUp, Slack
+- **Data & Analytics:** Data Analytics, Matplotlib, Seaborn, R
+- **Developer Tools:** VS Code, Git/GitHub, Docker, Figma, Claude, Codex, Cursor
 
 
 
